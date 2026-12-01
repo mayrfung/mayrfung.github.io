@@ -74,7 +74,7 @@ The lecture schedule below is tentative and subject to change; there may also be
 | [Lecture 15]() | 27/10 Tue | Multimodal LLMs | |  |
 | [Lecture 16](https://drive.google.com/file/d/1Vnccqc_KlT4xD6AEOZGP0qX51JsPwhwM/view?usp=sharing) | 29/10 Thu | MOEs | |  |
 | [Lecture 17](https://drive.google.com/file/d/1quwbZZjN5GcMVduJ0cLMala1apeLniZx/view?usp=sharing) | 03/11 Tue | Practice Question Review and AI4AI | | |
-| Lecture 18 | 05/11 Thu | Guest Lecture - Parsimonious Model Adaptation | | **HW2 Due** |
+| [Lecture 18](https://drive.google.com/file/d/1PuzA9INZljNUk1pYDKDyi6tHY_JFTk_G/view?usp=sharing) | 05/11 Thu | Guest Lecture - Parsimonious Model Adaptation | | **HW2 Due** |
 | [Lecture 19](https://drive.google.com/file/d/112dRPlk_vdILA8XQ_TWFv07SPlCOtKmU/view?usp=sharing) | 10/11 Tue | Agent Harness | |  |
 | [Lecture 20](https://drive.google.com/file/d/12o6FnGXLZt02-F1EoniIofvC-TZCgBOF/view?usp=sharing) | 12/11 Thu | Test-Time Training (TTT) and OPD | | [**HW3 Out**](https://github.com/hkust-nlp/COMP4901B-LLMs/tree/main/assignment3)|
 | [Lecture 21]() | 17/11 Tue | Embodied AI Agents | | |
