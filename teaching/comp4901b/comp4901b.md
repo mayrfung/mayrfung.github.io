@@ -71,7 +71,7 @@ The lecture schedule below is tentative and subject to change; there may also be
 | [Lecture 12](https://drive.google.com/file/d/1AJXkZXwIE7WmsMDwRn4FQ-XbLsAz4z7w/view?usp=sharing) | 15/10 Thu | LLM Agents and Tool Use | | |
 | [Lecture 13](https://drive.google.com/file/d/1b8026I60DZ_lrxKPCQepO4BKF0Q_Ny_z/view?usp=sharing) | 20/10 Tue | RAG | | |
 | [Lecture 14](https://drive.google.com/file/d/1R10P_-j8Jetkb80wOTUF5RqP_AuLo_qa/view?usp=sharing) | 22/10 Thu | LLM Bias and Safety | | |
-| [Lecture 15]() | 27/10 Tue | Multimodal LLMs | |  |
+| [Lecture 15](https://drive.google.com/file/d/1YMw4Iv55rQN123QBdg2JkJEFoYdcuZvg/view?usp=sharing) | 27/10 Tue | Multimodal LLMs | |  |
 | [Lecture 16](https://drive.google.com/file/d/1Vnccqc_KlT4xD6AEOZGP0qX51JsPwhwM/view?usp=sharing) | 29/10 Thu | MOEs | |  |
 | [Lecture 17](https://drive.google.com/file/d/1quwbZZjN5GcMVduJ0cLMala1apeLniZx/view?usp=sharing) | 03/11 Tue | Practice Question Review and AI4AI | | |
 | [Lecture 18](https://drive.google.com/file/d/1PuzA9INZljNUk1pYDKDyi6tHY_JFTk_G/view?usp=sharing) | 05/11 Thu | Guest Lecture - Parsimonious Model Adaptation | | **HW2 Due** |
